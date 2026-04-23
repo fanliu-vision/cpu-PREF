@@ -1,0 +1,12 @@
+mode: pid
+target_pid: null
+
+sample_seconds: 5
+frequency: 49
+event: cpu-clock
+
+perf_path: /usr/lib/linux-tools/6.8.0-110-generic/perf
+output_dir: ./data
+flamegraph_dir: ./third_party/FlameGraph
+
+retention_segments: 50

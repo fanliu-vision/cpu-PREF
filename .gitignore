@@ -1,0 +1,15 @@
+﻿.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+build/
+dist/
+*.egg-info/
+
+data/*.log
+data/flamegraphs/
+data/folded/
+data/manifest.jsonl
